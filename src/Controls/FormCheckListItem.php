@@ -4,7 +4,7 @@
 namespace PinaRoleBasedResourceAccess\Controls;
 
 
-use Pina\Controls\FormCheckbox;
+use Pina\Controls\Form\FormCheckbox;
 use Pina\Html;
 
 class FormCheckListItem extends FormCheckbox

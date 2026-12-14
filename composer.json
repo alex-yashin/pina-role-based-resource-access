@@ -14,8 +14,7 @@
     }
   ],
   "require": {
-    "php": ">=7.2",
-    "pinahq/framework": "*"
+    "php": ">=7.4"
   },
   "require-dev": {
     "phpunit/phpunit": "6.*"

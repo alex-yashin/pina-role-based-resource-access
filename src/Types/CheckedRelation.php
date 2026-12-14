@@ -6,7 +6,7 @@ namespace PinaRoleBasedResourceAccess\Types;
 
 use Exception;
 use Pina\App;
-use Pina\Controls\FormSelect;
+use Pina\Controls\Form\FormSelect;
 use Pina\Html;
 use PinaRoleBasedResourceAccess\Controls\FormCheckList;
 use Pina\Types\Relation;

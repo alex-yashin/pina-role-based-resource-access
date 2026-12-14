@@ -5,7 +5,7 @@ namespace PinaRoleBasedResourceAccess\Controls;
 
 
 use Pina\App;
-use Pina\Controls\FormSelect;
+use Pina\Controls\Form\FormSelect;
 use Pina\Html;
 
 class FormCheckList extends FormSelect

@@ -17,9 +17,9 @@ class LabeledText extends Control
         }
     }
 
-    protected function draw()
+    protected function draw(): string
     {
-        return Html::tag('span', $this->drawInnerBefore() . $this->drawInner() . $this->drawInnerAfter(), $this->makeAttributes(['class' => 'label']));
+        return Html::tag('span', Html::encode($this->text), $this->makeAttributes(['class' => 'label']));
     }
 
 }
